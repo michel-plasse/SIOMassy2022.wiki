@@ -1,5 +1,7 @@
 # Exemple de diagramme de séquence
+Pour le produire, allez sur http://www.plantuml.com/plantum
 
+<pre>
 @startuml
 participant Navigateur
 participant Vue
@@ -15,4 +17,4 @@ Controleur -> Vue: inscription.jsp
 Vue -> Navigateur: formulaire avec erreurs
 
 @enduml
-
+</pre>
