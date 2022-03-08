@@ -18,7 +18,7 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
 
 1. Organiser le travail par groupe, qui est efficace en apprentissage :
    1. Le _formateur_ crée un exercice à faire en groupe (EFG). [2]
-   1. Le participant crée un groupe et y ajoute des étudiants. [2]
+   1. Le participant crée un groupe et y ajoute des étudiants. [2](Adem)
    1. Le participant affiche un EFG, en listant ses groupes et leurs membres [3], peut explorer JSON] (Karim)
    1. Le participant liste les EFG du canal. [1]
 1. Poser une question, pour avoir un retour rapide (y compris les pouces) :
