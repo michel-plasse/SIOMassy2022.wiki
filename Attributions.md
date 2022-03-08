@@ -47,15 +47,15 @@ Le formateur liste les passages de questionnaire. [2]
 Le formateur affiche les résultats d'un passage de questionnaire. [1]
 
 
-Le formateur liste les évaluations qu'il a données ou va donner. [2] Rayanne
+Le formateur liste les évaluations qu'il a données ou va donner. [2] Rayanne OUALI
 
 L'étudiant liste les évaluations qu'il a passées ou va passer. [1] 
 
-Le formateur planifie une évaluation (et la modifier ou la supprimer). [1]Rayanne
+Le formateur planifie une évaluation (et la modifier ou la supprimer). [1]Rayanne OUALI
 
-Le formateur liste les notes pour une évaluation. [1] Abdallah 
+Le formateur liste les notes pour une évaluation. [1] Abdallah MOUNIR
 
-Le formateur saisit les notes d'une évaluation. [2] Abdallah
+Le formateur saisit les notes d'une évaluation. [2] Abdallah MOUNIR
 
 
 Le membre peut lister les sessions en cours (et en option les anciennes, pour se rappeler d'anciens étudiants). [1]
