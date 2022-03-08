@@ -58,12 +58,12 @@ Le formateur liste les notes pour une évaluation. [1] Abdallah MOUNIR
 Le formateur saisit les notes d'une évaluation. [2] Abdallah MOUNIR
 
 
-Le membre peut lister les sessions en cours (et en option les anciennes, pour se rappeler d'anciens étudiants). [1]
+Le membre peut lister les sessions en cours (et en option les anciennes, pour se rappeler d'anciens étudiants). [1]  Abdillahi HASSAN
 
 Le membre peut afficher le trombinoscope d'une session. [1]
 
 
-L'étudiant s'inscrit sur l'application (confirmation par email). [3]
+L'étudiant s'inscrit sur l'application (confirmation par email). [3]  Abdillahi HASSAN
 
 Le gestionnaire ou le formateur l'accepte dans une session de formation (ou l'en retire, si erreur). [2]
 
