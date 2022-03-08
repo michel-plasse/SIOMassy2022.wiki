@@ -2,7 +2,7 @@
 
 Le formateur crée un exercice à faire en groupe (EFG). [2]
 
-Le participant crée un groupe et y ajoute des étudiants. [2]
+Le participant crée un groupe et y ajoute des étudiants. [2] Kylian Yahmi
 
 Le participant affiche un EFG, en listant ses groupes et leurs membres [3], peut explorer JSON]
 
@@ -20,7 +20,7 @@ Le participant liste les questions du canal [1]  Dieynaba KANTE
 
 L'étudiant signale sa présence à la séance courante. [1]
 
-Le membre liste les présences à une séance. [1]
+Le membre liste les présences à une séance. [1] Kylian Yahmi
 
 Le membre liste la présence d'un étudiant donné à toutes les séances. [1]
 
