@@ -13,7 +13,7 @@ Le formateur pose une question (oui/non, à choix multiples, à saisie libre) [2
 
 Le participant répond à une question [1]
 
-Le participant affiche les réponses à une question [1] (Cheick)
+Le participant affiche les réponses à une question [1]
 
 Le participant liste les questions du canal [1]  Dieynaba KANTE
 
@@ -70,7 +70,7 @@ Le gestionnaire ou le formateur l'accepte dans une session de formation (ou l'en
 
 L'administrateur gère les canaux (crud). [2]
 
-L'administrateur gère les membres d'un canal. [2]
+L'administrateur gère les membres d'un canal. [2] Da Silva David
 
 Le membre liste les membres d'un canal. [1]
 
