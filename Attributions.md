@@ -11,7 +11,7 @@ Le participant liste les EFG du canal. [1]
 
 Le formateur pose une question (oui/non, à choix multiples, à saisie libre) [2]
 
-Le participant répond à une question [1]Nadjia M'zali
+Le participant répond à une question [1]
 
 Le participant affiche les réponses à une question [1]
 
@@ -32,7 +32,7 @@ Le formateur affiche les participations de chaque étudiant à la séance (et au
 Le formateur met à jour la participation d'un étudiant (absent/aucune/un peu/beaucoup). [1 ou 2 si Ajax]
 
 
-Le formateur liste ses questionnaires (toutes sessions confondues). [1]
+Le formateur liste ses questionnaires (toutes sessions confondues). [1]Nadjia M'zali
 
 Le formateur affiche, crée, modifie, supprime un questionnaire. [2]  Dieynaba KANTE
 
