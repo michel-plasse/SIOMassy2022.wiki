@@ -22,7 +22,7 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. Le participant affiche un EFG, en listant ses groupes et leurs membres [3], peut explorer JSON] (Karim)
    1. Le participant liste les EFG du canal. [1]
 1. Poser une question, pour avoir un retour rapide (y compris les pouces) :
-   1. Le formateur pose une question (oui/non, à choix multiples, à saisie libre) [2] 
+   1. Le formateur pose une question (oui/non, à choix multiples, à saisie libre) [2]      (Cheick)
    1. Le participant répond à une question [1] 
    1. Le participant affiche les réponses à une question [1]
    1. Le participant liste les questions du canal [1]
