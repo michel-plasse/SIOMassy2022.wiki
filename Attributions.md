@@ -1,7 +1,9 @@
 # Répartitions des fonctionnalités
 
 Le formateur crée un exercice à faire en groupe (EFG). [2]
+
 Le participant crée un groupe et y ajoute des étudiants. [2]
+
 Le participant affiche un EFG, en listant ses groupes et leurs membres [3], peut explorer JSON]
 Le participant liste les EFG du canal. [1]
 
