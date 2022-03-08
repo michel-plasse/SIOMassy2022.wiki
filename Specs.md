@@ -37,7 +37,6 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
 1. Questionnaires, pour que les étudiants et le formateur mesurent les acquis de chacun :
    1. Le _formateur_ liste ses questionnaires (toutes sessions confondues). [1]
    1. Le _formateur_ affiche, crée, modifie, supprime un questionnaire. [2]
-   1. Le _formateur_ ajoute un questionnaire à une séance. [1]
    1. L'_étudiant_ liste ses questionnaires (passés ou à passer). [1]
    1. L'_étudiant_ répond à un questionnaire. [1], à fusionner avec « liste ses »
    1. Le _formateur_ lance un questionnaire dans une séance. [1]
