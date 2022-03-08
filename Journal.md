@@ -10,6 +10,6 @@ Les personnes absentes ont à choisir 2 fonctionnalités à développer :
 * Au plus une fonctionnalité de niveau 1.
 
 Pour la séance prochaine, tout le monde :
-* Exprime précisément comment vérifier sa fonctionnalité (tests d'acceptation), dans le wiki.
+* Exprime précisément comment vérifier sa fonctionnalité (tests d'acceptation), dans le wiki. Basez-vous sur l'exemple de <a href="Connexion">Connexion</a>.
 * Écrit le diagramme de séquence de ses 2 fonctionnalités dans la branche master (il ne peut pas y avoir de conflit).
 
