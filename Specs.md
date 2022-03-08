@@ -27,7 +27,7 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. Le participant affiche les réponses à une question [1]
    1. Le participant liste les questions du canal [1]
 1. Feuille de présence, pour faciliter au maximum cette tâche administrative :
-   1. L'_étudiant_ signale sa présence à la séance courante. [1] (Mouhamadou)
+   1. L'_étudiant_ signale sa présence à la séance courante. [1]                 (Mouhamadou)
    1. Le _membre_ liste les présences à une séance. [1]
    1. Le _membre_ liste la présence d'un étudiant donné à toutes les séances. [1]
    1. Le _formateur_ démarre une séance. [1]
@@ -52,7 +52,7 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. Le _membre_ peut lister les sessions en cours (et en option les anciennes, pour se rappeler d'anciens étudiants). [1]
    1. Le _membre_ peut afficher le trombinoscope d'une session. [1]
 1. Inscription des étudiants, pour soulager l'administration :
-   1. L'_étudiant_ s'inscrit sur l'application (confirmation par email). [3] (Mouhamadou)
+   1. L'_étudiant_ s'inscrit sur l'application (confirmation par email). [3]                   (Mouhamadou)
    1. Le _gestionnaire_ ou le _formateur_ l'accepte dans une session de formation (ou l'en retire, si erreur). [2]
 1. Gestion des canaux, pour organiser les « classes » et les matières
    1. L'administrateur gère les canaux (crud). [2]
