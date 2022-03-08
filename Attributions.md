@@ -6,7 +6,7 @@ Le participant crée un groupe et y ajoute des étudiants. [2] Kylian Yahmi
 
 Le participant affiche un EFG, en listant ses groupes et leurs membres [3], peut explorer JSON]
 
-Le participant liste les EFG du canal. [1]
+Le participant liste les EFG du canal. [1](adem romdhane)
 
 
 Le formateur pose une question (oui/non, à choix multiples, à saisie libre) [2]
