@@ -11,7 +11,7 @@ Le participant liste les EFG du canal. [1]
 
 Le formateur pose une question (oui/non, à choix multiples, à saisie libre) [2]
 
-Le participant répond à une question [1]
+Le participant répond à une question [1]Nadjia M'zali
 
 Le participant affiche les réponses à une question [1]
 
@@ -42,7 +42,7 @@ L'étudiant répond à un questionnaire. [1], à fusionner avec « liste ses »
 
 Le formateur lance un questionnaire dans une séance. [1]
 
-Le formateur liste les passages de questionnaire. [2]
+Le formateur liste les passages de questionnaire. [2]Nadjia m'zali
 
 Le formateur affiche les résultats d'un passage de questionnaire. [1]
 
