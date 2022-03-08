@@ -24,7 +24,7 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
 1. Poser une question, pour avoir un retour rapide (y compris les pouces) :
    1. Le formateur pose une question (oui/non, à choix multiples, à saisie libre) [2]      (Cheick)
    1. Le participant répond à une question [1] 
-   1. Le participant affiche les réponses à une question [1]
+   1. Le participant affiche les réponses à une question [1]                               (Cheick)
    1. Le participant liste les questions du canal [1]
 1. Feuille de présence, pour faciliter au maximum cette tâche administrative :
    1. L'_étudiant_ signale sa présence à la séance courante. [1]                 (Mouhamadou)
