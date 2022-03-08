@@ -9,3 +9,7 @@ Les personnes absentes ont à choisir 2 fonctionnalités à développer :
 * Au moins une modification (pas une lecture).
 * Au plus une fonctionnalité de niveau 1.
 
+Pour la séance prochaine, tout le monde :
+* Exprime précisément comment vérifier sa fonctionnalité (tests d'acceptation), dans le wiki.
+* Écrit le diagramme de séquence de ses 2 fonctionnalités dans la branche master (il ne peut pas y avoir de conflit).
+
