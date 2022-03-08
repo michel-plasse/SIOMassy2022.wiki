@@ -9,7 +9,7 @@ Le participant affiche un EFG, en listant ses groupes et leurs membres [3], peut
 Le participant liste les EFG du canal. [1](adem romdhane)
 
 
-Le formateur pose une question (oui/non, à choix multiples, à saisie libre) [2]
+Le formateur pose une question (oui/non, à choix multiples, à saisie libre) [2] (Cheick)
 
 Le participant répond à une question [1](adem romdhane)
 
