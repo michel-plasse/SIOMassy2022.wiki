@@ -14,7 +14,7 @@ Le formateur pose une question (oui/non, à choix multiples, à saisie libre) [2
 Le participant répond à une question [1](adem romdhane)
 
 
-Le participant affiche les réponses à une question [1](adem romdhane)
+Le participant affiche les réponses à une question [1]
 
 
 Le participant liste les questions du canal [1]  Dieynaba KANTE
