@@ -15,7 +15,7 @@ Le participant répond à une question [1]
 
 Le participant affiche les réponses à une question [1]
 
-Le participant liste les questions du canal [1]
+Le participant liste les questions du canal [1]  Dieynaba KANTE
 
 
 L'étudiant signale sa présence à la séance courante. [1]
@@ -34,7 +34,7 @@ Le formateur met à jour la participation d'un étudiant (absent/aucune/un peu/b
 
 Le formateur liste ses questionnaires (toutes sessions confondues). [1]
 
-Le formateur affiche, crée, modifie, supprime un questionnaire. [2]
+Le formateur affiche, crée, modifie, supprime un questionnaire. [2]  Dieynaba KANTE
 
 L'étudiant liste ses questionnaires (passés ou à passer). [1]
 
