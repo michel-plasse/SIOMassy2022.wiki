@@ -4,7 +4,7 @@ Le formateur crée un exercice à faire en groupe (EFG). [2]
 
 Le participant crée un groupe et y ajoute des étudiants. [2] Kylian Yahmi
 
-Le participant affiche un EFG, en listant ses groupes et leurs membres [3], peut explorer JSON]
+Le participant affiche un EFG, en listant ses groupes et leurs membres [3], peut explorer JSON] (Karim)
 
 Le participant liste les EFG du canal. [1](adem romdhane)
 
@@ -42,7 +42,7 @@ L'étudiant liste ses questionnaires (passés ou à passer). [1]
 
 L'étudiant répond à un questionnaire. [1], à fusionner avec « liste ses »
 
-Le formateur lance un questionnaire dans une séance. [1]
+Le formateur lance un questionnaire dans une séance. [1](Karim)
 
 Le formateur liste les passages de questionnaire. [2]Nadjia m'zali
 
