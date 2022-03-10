@@ -42,7 +42,7 @@ L'étudiant liste ses questionnaires (passés ou à passer). [1]
 
 L'étudiant répond à un questionnaire. [1], à fusionner avec « liste ses »
 
-Le formateur lance un questionnaire dans une séance. [1](Karim)
+Le formateur lance un questionnaire dans une séance. [1]  (Karim)
 
 Le formateur liste les passages de questionnaire. [2]Nadjia m'zali
 
