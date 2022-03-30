@@ -1,4 +1,4 @@
-# (fct 2) Organiser le travail à faire en groupe - spécifications
+# Exercices à faire en groupe (EFG) - spécifications
 
 ## En tant que participant, je peux afficher un exercice en groupe, pour savoir qui travaille avec qui
 ### Tests d'acceptation
