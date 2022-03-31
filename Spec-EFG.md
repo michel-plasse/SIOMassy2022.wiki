@@ -1,5 +1,11 @@
 # Exercices à faire en groupe (EFG) - spécifications
 
+Certains exercices se pratiquent en groupe, notamment les jeux de rôles (ex : A client, B consultant, C superviseur). Un effectif (les membres d'un canal par exemple) se répartit alors en groupes de même taille, pour un exercice donné. Toutefois, cela n'est pas toujours exactement possible, l'effectif n'étant pas forcément multiple de la taille des groupes, et il faut alors trouver un accommodement. Par exemple, pour un effectif de 14 et des groupes de 3, nous avons 4 groupes de 3 + 2 personnes restantes.
+
+Lors de la création de l'EFG, le créateur choisit le nombre de personnes souhaité par groupe. L'application (en JS) calcule le nombre de groupes complets et le nombre de personnes restantes.
+
+Par exemple pour une promotion de 14 et des groupes de 3, nous avons 4 groupes complets + 2 personnes restantes. L'application propose alors une répartition 3,3,3,3,2 (le reliquat forme un groupe) ou 3,3,4,4 (les personnes restantes sont distribuées dans les groupes existants). L'utilisateur peut choisir l'un ou l'autre. Idéalement, il pourrait modifier directement cette répartition, l'application vérifiant qu'elle donne le bon total de membres de la promotion.
+
 ## En tant que participant, je peux afficher un exercice en groupe, pour savoir qui travaille avec qui
 ### Tests d'acceptation
 1. Sont affichés le id, le nom et les consignes de l'exercice, et le prénom/nom du formateur l'ayant donné.
@@ -35,12 +41,7 @@
 1. L’exercice terminé peut être archivé par le formateur.
 
 
-## Niveau fonctionnel
-
-Lors de la création de l'EFG, le créateur choisit le nombre de personnes souhaité par groupe. L'application (en JS) calcule le nombre de groupes complets et le nombre de personnes restantes.
-
-Par exemple pour une promotion de 14 et des groupes de 3, nous avons 4 groupes complets + 2 personnes restantes. L'application propose alors une répartition 3,3,3,3,2 (le reliquat forme un groupe) ou 3,3,4,4 (les personnes restantes sont distribuées dans les groupes existants). L'utilisateur peut choisir l'un ou l'autre. Idéalement, il pourrait modifier directement cette répartition, l'application vérifiant qu'elle donne le bon total de membres de la promotion.
-Conception
+## Conception
 
 Dans le tableau efg, nous stockons les effectifs voulus des groupes (colonne 'groupes') sous la forme d'une chaine de caractères (ex : '4,4,3,3'). Il est important que les valeurs soient en **ordre décroissant**. Le contrôleur qui assure la création de l'EFG doit le garantir.
 
