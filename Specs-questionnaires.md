@@ -14,3 +14,5 @@ pour en lancer un dans un canal.
    1. Je peux saisir un nom de canal pour lancer le questionnaire dans le canal.
    1. Je dois valider.
    1. Le questionnaire apparait alors dans le canal.
+
+## Créer un questionnaire
