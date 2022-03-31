@@ -36,11 +36,11 @@ Le formateur met à jour la participation d'un étudiant (absent/aucune/un peu/b
 
 Le formateur liste ses questionnaires (toutes sessions confondues). [1]Nadjia M'zali
 
-Le formateur affiche, crée, modifie, supprime un questionnaire. [2]  Dieynaba KANTE
+Le formateur affiche, crée, modifie, supprime un questionnaire. [2]  
 
 L'étudiant liste ses questionnaires (passés ou à passer). [1]
 
-L'étudiant répond à un questionnaire. [1], à fusionner avec « liste ses »
+L'étudiant répond à un questionnaire. [1], à fusionner avec « liste ses »  Dieynaba
 
 Le formateur lance un questionnaire dans une séance. [1]  (Karim)
 
