@@ -1,4 +1,4 @@
-En tant que formateur ou le gestionnaire, je peux accepter ou refuser un membre dans un canal
+En tant que formateur ou le gestionnaire, je peux accepter ou refuser un l'étudiant dans un canal
 
 ## Critère d’acceptation
 1.	L’étudiant se connecte en saisissant sont identifiant et son mot passe (sous-entendu : l'application refuse que je ne les saisisse pas quand je valide).
