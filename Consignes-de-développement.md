@@ -23,3 +23,5 @@ méthode de DAO
 1. Controleur contrôle le paramètre idCanal
 
 Nous avons ainsi 6 étapes. Autre avantage : les autres membres de l'équipe ont accès à notre dernière validation, ce qui accélère le travail de groupe. On parle d'_intégration continue_.
+
+## Décisions de conception
