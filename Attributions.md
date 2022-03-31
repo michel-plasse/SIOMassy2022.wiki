@@ -29,7 +29,7 @@ Le membre liste la présence d'un étudiant donné à toutes les séances. [1] D
 Le formateur démarre une séance. [1] 
 
 
-Le formateur affiche les participations de chaque étudiant à la séance (et au total des séances) [1]
+Le formateur affiche les participations de chaque étudiant à la séance (et au total des séances) [1] Ilyesse
 
 Le formateur met à jour la participation d'un étudiant (absent/aucune/un peu/beaucoup). [1 ou 2 si Ajax]
 
@@ -70,7 +70,7 @@ L'étudiant s'inscrit sur l'application (confirmation par email). [3]  Abdillahi
 Le gestionnaire ou le formateur l'accepte dans une session de formation (ou l'en retire, si erreur). [2] SALL Mouhamadou
 
 
-L'administrateur gère les canaux (crud). [2]
+L'administrateur gère les canaux (crud). [2] Ilyesse
 
 L'administrateur gère les membres d'un canal. [2] Da Silva David
 
