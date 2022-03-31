@@ -4,7 +4,7 @@
 
 - **_Kylian YAHMI_** : Le participant crée un groupe et y ajoute des étudiants. [2]
 
-- **_# Karim AMMARI_** : Le participant affiche un EFG, en listant ses groupes et leurs membres [3], peut explorer JSON]
+- **_Karim AMMARI_** : Le participant affiche un EFG, en listant ses groupes et leurs membres [3], peut explorer JSON]
 
 - **_Adem ROMDHANE_** : Le participant liste les EFG du canal. [1]
 
