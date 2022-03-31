@@ -29,25 +29,29 @@ pour que les étudiants en prennent connaissance, et que j'en ai une trace.
 
 
 ## Lister les évaluations données ou que l'on va donner.
-En tant que formateur,
-Je dois lister les évaluations données ou que je vais donner,
-Pour qu’elles soient visibles aux étudiants.
+En tant que formateur,<br/>
+je peux lister mes évaluations (celles données ou que je vais donner),<br/>
+pour avoir un tableau de bord et saisir les notes éventuellement.
 
 ### Critères d'acceptation
-1. Il faut être connecter en tant que formateur (l’appli refuse si ce n’est pas le cas). Je dois valider ma saisie.
-1. Si je suis reconnu, je suis redirigé vers mon espace personnel.
-1. Je peux directement gérer les évaluations dans une rubrique appropriée. Message de confirmation pour chaque action (« êtes-vous sur de vouloir… »).
-1. J’ai ensuite la possibilité de faire afficher la liste des évaluations que j’ai rentré au préalable de même pour les autres utilisateurs (étudiant).
+1. Toutes les évaluations que j'ai données et celles que j'ai planifiées sont affichées, et seulement elles.
+1. Chacune affiche son intitulé, le nom de son canal, sa date, sa durée et si elle est corrigée.
+1. Elles sont classées de la plus récente à la plus ancienne.
+1. La liste est paginée, à raison de 10 par page.
+1. Un bouton pour ajouter une évaluation est affiché.
+1. Les évaluations futures (et elles seules) ont un bouton pour la supprimer.
 
 ## Planifier une évaluation (et la modifier ou la supprimer).
-En tant que formateur,
-Je peux planifier une évaluation, la modifier et la supprimer dans le service du centre de formation,
+En tant que formateur,<br/>
+Je peux planifier une évaluation,<br/>
 Pour qu'elle soit visible par les étudiants.
 
 ### Critères d'acceptation
-1. Il faut être connecter en tant que formateur (l’appli refuse si ce n’est pas le cas). Je dois valider ma saisie.
-1. Si je suis reconnu, je suis redirigé vers mon espace personnel.
-1. Je peux directement gérer les évaluations dans une rubrique appropriée. Message de confirmation pour chaque action (« êtes-vous sur de vouloir… »).
-
+1. Je dois saisir l'intitulé, la date et la durée de l'évaluation.
+1. Je dois choisir le canal dans une liste déroulante.
+1. La date doit être postérieure à maintenant.
+1. La durée s'écrit en nombre de minutes.
+1. Je dois valider ma saisie.
+1. Je suis redirigé vers la liste de mes évaluations.
 
 
