@@ -1,12 +1,12 @@
 # Exercices à faire en groupe (EFG) - spécifications
 
-Certains exercices se pratiquent en groupe, notamment les jeux de rôles (ex : A client, B consultant, C superviseur). Un effectif (les membres d'un canal par exemple) se répartit alors en groupes de même taille, pour un exercice donné. Toutefois, cela n'est pas toujours exactement possible, l'effectif n'étant pas forcément multiple de la taille des groupes, et il faut alors trouver un accommodement. Par exemple, pour un effectif de 14 et des groupes de 3, nous avons 4 groupes de 3 + 2 personnes restantes.
+Certains exercices se pratiquent en groupe, notamment les jeux de rôles (ex : A client, B consultant, C superviseur). Un effectif (les membres d'un canal par exemple) se répartit alors en groupes de même taille, pour un exercice donné. Toutefois, cela n'est pas toujours exactement possible, l'effectif n'étant pas forcément multiple de la taille des groupes, et il faut alors trouver un accommodement. Par exemple, pour un effectif de 14 et des groupes de 3, nous avons 4 groupes de 3 + 2 personnes restantes. Nous pouvons distribuer ces deux personnes sur les 4 groupes, une par groupe, ce qui donnera une répartition 3, 3, 4, 4 (dans tous les cas, chaque groupe en récupérera 0 ou 1). Ou bien nous faisons un groupe de ces 2 personnes (3, 3, 3, 3, 2). Ceci reste au choix du formateur, l'application doit le lui proposer.
 
-Lors de la création de l'EFG, le créateur choisit le nombre de personnes souhaité par groupe. L'application (en JS) calcule le nombre de groupes complets et le nombre de personnes restantes.
+Lors de la création de l'EFG, le créateur choisit le nombre de personnes souhaité par groupe. L'application calcule le nombre de groupes complets et le nombre de personnes restantes, et propose les 2 formules possibles (personnes restantes distribuées sur les groupes, ou formant un groupe). Dans notre exemple d'une promotion de 14 et des groupes de 3, elle propose une répartition 3,3,3,3,2 (le reliquat forme un groupe) ou 3,3,4,4 (les personnes restantes sont distribuées dans les groupes existants). L'utilisateur doit choisir l'une ou l'autre.
 
-Par exemple pour une promotion de 14 et des groupes de 3, nous avons 4 groupes complets + 2 personnes restantes. L'application propose alors une répartition 3,3,3,3,2 (le reliquat forme un groupe) ou 3,3,4,4 (les personnes restantes sont distribuées dans les groupes existants). L'utilisateur peut choisir l'un ou l'autre. Idéalement, il pourrait modifier directement cette répartition, l'application vérifiant qu'elle donne le bon total de membres de la promotion.
+Ensuite, les étudiants forment eux-mêmes les groupes : un étudiant décide de créer un groupe, et ajoute ceux qui veulent s'y joindre. Pour cela, il faut afficher l'exercice, avec tous les groupes déjà définis, chacun avec ses membres, plus l'ensemble des étudiants pas encore dans un groupe.
 
-## En tant que participant, je peux afficher un exercice en groupe, pour savoir qui travaille avec qui
+## En tant que participant, je peux afficher un exercice en groupe, pour savoir qui travaille avec qui et voir qui est encore disponible
 ### Tests d'acceptation
 1. Sont affichés le id, le nom et les consignes de l'exercice, et le prénom/nom du formateur l'ayant donné.
 1. Les groupes sont listés.
@@ -52,7 +52,7 @@ Ces 2 déclencheurs vont vérifier que :
 1. Il n'y a pas plus de groupes prévus.
 1. Chaque groupe n'a pas plus de membres que le nombre prévu. 
 
-La 1ere condition se vérifie en fabriquant un tableau JSON : en supposant que la liste des effectifs des groupes soit list, il faut que `JSON_LENGTH(CONCAT('[', list, ']')) < JSON_LENGTH(CONCAT('[', groupes, ']'))`.
+La 1ere condition se vérifie en fabriquant un tableau JSON : en supposant que la liste des effectifs des groupes soit dans la variable list, il faut que `JSON_LENGTH(CONCAT('[', list, ']')) < JSON_LENGTH(CONCAT('[', groupes, ']'))`.
 
 La 2de condition se vérifie via `groupes_fabriques < groupes`, où groupes_fabriques est obtenu ainsi :
 
@@ -67,6 +67,6 @@ FROM (
 
 Lors de la création de l'EFG, cette chaîne de caractères vaut NULL. Quand un utilisateur crée un groupe puis qu'un membre y est ajouté, la chaîne vaut '1'. Ensuite cette chaîne évolue et prend la forme 'n1,n2...,nk', avec n1 <= n2 <= ... nk. Si la répartition est correcte, tant que les groupes ne sont pas au complet, chaque groupe formé a au plus le nombre de membres du groupe prévu correspondant.
 
-C'est pourquoi il faut que dans la colonne groupes, les valeurs soient triées par ordre croissant. De même, pour avoir la même forme que le résultat de GROUP_CONCAT, il faut qu'il n'y ait pas d'espace après le séparateur (la virgule).
+C'est pourquoi il faut que dans la colonne groupes, les valeurs soient triées par ordre décroissant. De même, pour avoir la même forme que le résultat de GROUP_CONCAT, il faut qu'il n'y ait pas d'espace après le séparateur (la virgule).
 Tout ça a sans doute l'air compliqué, mais c'est qu'en fait il s'agit d'une fonctionnalité sophistiquée malgré une apparente simplicité d'usage. Donc, c'est intéressant, pas vrai ?
 
