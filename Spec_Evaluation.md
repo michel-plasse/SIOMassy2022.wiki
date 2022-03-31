@@ -28,7 +28,7 @@ pour que les étudiants en prennent connaissance, et que j'en ai une trace.
    1. Je suis redirigé vers la liste de mes évaluations.
 
 
-##Lister les évaluations données ou que l'on va donner.
+## Lister les évaluations données ou que l'on va donner.
 En tant que formateur,
 Je dois lister les évaluations données ou que je vais donner,
 Pour qu’elles soient visibles aux étudiants.
@@ -39,7 +39,7 @@ Pour qu’elles soient visibles aux étudiants.
 1. Je peux directement gérer les évaluations dans une rubrique appropriée. Message de confirmation pour chaque action (« êtes-vous sur de vouloir… »).
 1. J’ai ensuite la possibilité de faire afficher la liste des évaluations que j’ai rentré au préalable de même pour les autres utilisateurs (étudiant).
 
-##Planifier une évaluation (et la modifier ou la supprimer).
+## Planifier une évaluation (et la modifier ou la supprimer).
 En tant que formateur,
 Je peux planifier une évaluation, la modifier et la supprimer dans le service du centre de formation,
 Pour qu'elle soit visible par les étudiants.
