@@ -1,6 +1,6 @@
 # Répartitions des fonctionnalités
 
-Le formateur crée un exercice à faire en groupe (EFG). [2]
+* Le formateur crée un exercice à faire en groupe (EFG). [2]
 
 - **_Kylian YAHMI_** : Le participant crée un groupe et y ajoute des étudiants. [2]
 
