@@ -41,7 +41,7 @@ Ensuite, les étudiants forment eux-mêmes les groupes : un étudiant décide de
 1. L’exercice terminé peut être archivé par le formateur.
 
 
-## Conception
+## Conception
 
 Dans le tableau efg, nous stockons les effectifs voulus des groupes (colonne 'groupes') sous la forme d'une chaine de caractères (ex : '4,4,3,3'). Il est important que les valeurs soient en **ordre décroissant**. Le contrôleur qui assure la création de l'EFG doit le garantir.
 
