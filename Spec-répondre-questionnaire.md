@@ -1,6 +1,6 @@
-## En tant que étudiant
+# En tant que étudiant
 
-# Critère d'acceptation
+## Critère d'acceptation
 
 Je dois répondre aux questionnaires proposés par un formateur
 Chaque question a une durée limitée
