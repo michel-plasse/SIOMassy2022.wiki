@@ -2,7 +2,7 @@
 
 ## Critère d'acceptation
 
-Je dois répondre aux questionnaires proposés par un formateur <br>
-Chaque question a une durée limitée <br>
-Une fois une question répondue je passe au suivant <br>
-A la fin de tous les qustionnaires, les réponses s'affichent <br>
+1. Je dois répondre aux questionnaires proposés par un formateur <br>
+2. Chaque question a une durée limitée <br>
+3. Une fois une question répondue je passe au suivant <br>
+4. A la fin de tous les qustionnaires, les réponses s'affichent <br>
