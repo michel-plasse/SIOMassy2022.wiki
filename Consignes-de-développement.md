@@ -24,7 +24,7 @@ méthode de DAO
 
 Nous avons ainsi 6 étapes. Autre avantage : les autres membres de l'équipe ont accès à notre dernière validation, ce qui accélère le travail de groupe. On parle d'_intégration continue_.
 
-## Mise à jour de la base de données
+## Modification de la base de données
 Quand nous avons des changements à opérer sur le schéma de la base de données, il faut la recréer et la repeupler. Bien sûr, les changements de schéma induisent des changements dans la procédure stockée qui remet les données à jour : les INSERT doivent prendre en compte les nouvelles colonnes, celles renommées et celles supprimées, de même que les nouveaux tableaux.
 
 Il faut ainsi :
@@ -32,4 +32,6 @@ Il faut ainsi :
 1. Lancer apply_to_all_tables.sql, utilisé dans la procédure de remise à jour.
 1. Lancer éventuellement create-user.sql, pour renouveler les droits de l'utilisateur sur la base de données.
 1. Lancer rest-siomass2022.sql pour réinitialiser les données.
+
+
 ## Décisions de conception
