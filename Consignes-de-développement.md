@@ -8,7 +8,7 @@ Nous avons 4 éléments à créer en Java : le contrôleur, le modèle, la DAO e
 De plus, il faut tester à part le code SQL, pour être sûr en cas d'erreur que c'est la DA et non la requête qui a un souci.
 
 1. Créer EFGsServlet, et dans son doGet, renvoyer
-à la vue + créer EFGs.jsp avec juste "ok"
+à la vue + créer EFGs.jsp qui affiche juste son nom (EFGs.jsp)
 1. Créer EFG (modèle) + dans le doGet du contrôleur,
  instancier (en dur) EFG et le passer à la vue
 request.setAttribute("efgs", efgs) + écrire la vue
