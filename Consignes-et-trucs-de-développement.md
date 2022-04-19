@@ -33,5 +33,20 @@ Il faut ainsi :
 1. Lancer éventuellement create-user.sql, pour renouveler les droits de l'utilisateur sur la base de données.
 1. Lancer rest-siomass2022.sql pour réinitialiser les données.
 
+## Nommage
+1. Respecter les standard Java et SQL (camelCase en Java, minuscules avec souligné (underscore) en SQL)
+1. Pour une url quelqueUrl, créer une servlet QuelqueUrlServlet
 
-## Décisions de conception
+
+# Trucs de développement
+
+# Insertion ou mise à jour de la base de données
+Pour signaler la présence ou l'absence d'un étudiant, nous ajoutons une ligne dans presence_seance. Mais s'il faut changer
+sa présence en absence ou l'inverse, nous voulons que l'insertion soit remplacée par une mise à jour.
+C'est possible avec MySQL. Exemple simple avec le tableau canal :
+<pre>
+INSERT INTO canal(id_canal, nom)
+VALUES(5, 'Valeur 5')
+ON DUPLICATE KEY UPDATE nom='Valeur 5';
+</pre>
+Si le canal 5 n'existe pas, il est créé. S'il existe déjà, son nom est mis à 'Valeur 5'.
