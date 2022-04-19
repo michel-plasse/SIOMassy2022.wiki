@@ -1,7 +1,8 @@
 # Specs Sondages
 Un sondage est une question rapide posée par le formateur pour avoir du retour : question libre, pouces (comme sur discord et framateam), choix parmi quelques options.
 
-## En tant que participant, je peux afficher la liste des sondages, pour voir les réponses postées sur chacun.
+## Lister les sondages d'un canal
+En tant que participant, je peux afficher la liste des sondages, pour voir les réponses postées sur chacun.
 
 ## Tests d'acceptation
 1. Sont affichés l'énoncé, l'auteur du sondage
