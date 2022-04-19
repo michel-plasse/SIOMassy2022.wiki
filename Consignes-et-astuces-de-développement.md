@@ -38,7 +38,7 @@ Il faut ainsi :
 1. Pour une url quelqueUrl, créer une servlet QuelqueUrlServlet
 
 
-# Trucs de développement
+# Astuces de développement
 
 # Insertion ou mise à jour de la base de données
 Pour signaler la présence ou l'absence d'un étudiant, nous ajoutons une ligne dans presence_seance. Mais s'il faut changer
