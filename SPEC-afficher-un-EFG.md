@@ -33,17 +33,17 @@ Ces 2 déclencheurs vont vérifier que :
     Chaque groupe n'a pas plus de membres que le nombre prévu.
 
  > La 1ere condition se vérifie en fabriquant un tableau JSON : en supposant que la liste des effectifs des groupes soit dans la variable list, il faut que JSON_LENGTH(CONCAT('[', list, ']')) < JSON_LENGTH(CONCAT('[', groupes, ']')).
-La 2de condition se vérifie via groupes_fabriques < groupes, où groupes_fabriques est obtenu ainsi :
+> La 2de condition se vérifie via groupes_fabriques < groupes, où groupes_fabriques est obtenu ainsi :
 
-SELECT GROUP_CONCAT(nb) AS nbs
-FROM (
-    SELECT id_createur, count(*) AS nb
-    FROM membre_groupe_efg
-    WHERE id_efg = NEW.id_efg
-    GROUP BY id_createur
-    ORDER BY nb DESC
-) t;
-> 
+> SELECT GROUP_CONCAT(nb) AS nbs
+> FROM (
+>     SELECT id_createur, count(*) AS nb
+>    FROM membre_groupe_efg
+>    WHERE id_efg = NEW.id_efg
+>     GROUP BY id_createur
+>     ORDER BY nb DESC
+> ) t;
+ 
 Lors de la création de l'EFG, cette chaîne de caractères vaut NULL. Quand un utilisateur crée un groupe puis qu'un membre y est ajouté, la chaîne vaut '1'. Ensuite cette chaîne évolue et prend la forme 'n1,n2...,nk', avec n1 <= n2 <= ... nk. Si la répartition est correcte, tant que les groupes ne sont pas au complet, chaque groupe formé a au plus le nombre de membres du groupe prévu correspondant.
 
 C'est pourquoi il faut que dans la colonne groupes, les valeurs soient triées par ordre décroissant. De même, pour avoir la même forme que le résultat de GROUP_CONCAT, il faut qu'il n'y ait pas d'espace après le séparateur (la virgule). Tout ça a sans doute l'air compliqué, mais c'est qu'en fait il s'agit d'une fonctionnalité sophistiquée malgré une apparente simplicité d'usage. Donc, c'est intéressant, pas vrai ?
