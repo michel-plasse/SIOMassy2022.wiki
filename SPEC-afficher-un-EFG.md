@@ -1,16 +1,16 @@
-# Afficher un EFG
+# ****Afficher un EFG
 
 En tant que membre, je veux afficher un EFG, pour effectuer un entrainement via un questionnaire ou un QCM
 
-## Critère d’acceptation
+## ****Critère d’acceptation
 
  En tant que participant, je peux afficher un exercice en groupe, pour savoir qui travaille avec qui et voir qui est encore disponible
 
-## Tests d'acceptation
+## ****Tests d'acceptation
 
 Sont affichés le id, le nom et les consignes de l'exercice, et le prénom/nom du formateur l'ayant donné.
 
-    * Les groupes sont listés.
+    Les groupes sont listés.
     Chaque groupe affiche la liste des membres.
     Chaque membre affiche son prénom et son nom.
     Les membres qui ne sont pas encore dans un groupe sont listés à part.
@@ -21,7 +21,7 @@ Sont affichés le id, le nom et les consignes de l'exercice, et le prénom/nom d
     Tant que je ne suis dans aucun groupe, je peux m'ajouter à un groupe qui n'est pas complet.
     Tout membre ne peut être que dans un groupe au plus.
 
-## Conception
+## ****Conception
 
 Dans le tableau efg, nous stockons les effectifs voulus des groupes (colonne 'groupes') sous la forme d'une chaine de caractères (ex : '4,4,3,3'). Il est important que les valeurs soient en ordre décroissant. Le contrôleur qui assure la création de l'EFG doit le garantir.
 
@@ -32,9 +32,9 @@ Ces 2 déclencheurs vont vérifier que :
     Il n'y a pas plus de groupes prévus.
     Chaque groupe n'a pas plus de membres que le nombre prévu.
 
-La 1ere condition se vérifie en fabriquant un tableau JSON : en supposant que la liste des effectifs des groupes soit dans la variable list, il faut que JSON_LENGTH(CONCAT('[', list, ']')) < JSON_LENGTH(CONCAT('[', groupes, ']')).
+> La 1ere condition se vérifie en fabriquant un tableau JSON : en supposant que la liste des effectifs des groupes soit dans la variable list, il faut que JSON_LENGTH(CONCAT('[', list, ']')) < JSON_LENGTH(CONCAT('[', groupes, ']')).
 
-La 2de condition se vérifie via groupes_fabriques < groupes, où groupes_fabriques est obtenu ainsi :
+> La 2de condition se vérifie via groupes_fabriques < groupes, où groupes_fabriques est obtenu ainsi :
 
 SELECT GROUP_CONCAT(nb) AS nbs
 FROM (
