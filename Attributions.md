@@ -5,7 +5,7 @@
 * Le formateur lance un questionnaire dans une séance. [1]
 
 ## **_Yassine BEKHTAOUI_**
-* Aucune attribution
+* Sans fonctionnalité
 
 ## **_David DA SILVA_**
 * Le membre liste la présence d'un étudiant donné à toutes les séances. [1]
@@ -40,7 +40,7 @@
 * Le formateur planifie une évaluation (et la modifier ou la supprimer). [1]
 
 ## **_Tamby RAMANANTOANINA_**
-* Aucune attribution
+* Sans fonctionnalité
 
 ## **_Adem ROMDHANE_**
 * Le participant liste les EFG du canal. [1]
