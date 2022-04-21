@@ -11,12 +11,12 @@ En tant que participant, je peux afficher la liste des sondages, pour voir les r
 1. Si la question est de type texte libre, les réponses avec le nombre d'étudiants l'ayant choisie sont affichées. 
 1. Un clic sur un sondage affiche le détail du sondage.
 
-##Affichage d'un sondage
+## Affichage d'un sondage
 En tant que participant,
 je peux voir les résultats d'un sondage,
 pour en faire la synthèse ou l'analyse
 
-###Tests d'acceptation
+### Tests d'acceptation
 1. Sont affichés l'énoncé, l'auteur du sondage
 1. La réponse (ou non réponse) de tous les membres du canal du sondage sont affichées
 1. Les membres sont triés par ordre alphabétique
