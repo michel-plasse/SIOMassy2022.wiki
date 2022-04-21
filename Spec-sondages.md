@@ -11,7 +11,7 @@ En tant que participant, je peux afficher la liste des sondages, pour voir les r
 1. Si la question est de type texte libre, les réponses avec le nombre d'étudiants l'ayant choisie sont affichées. 
 1. Un clic sur un sondage affiche le détail du sondage.
 
-##Résultats d'un sondage
+##Affichage d'un sondage
 En tant que participant,
 je peux voir les résultats d'un sondage,
 pour en faire la synthèse ou l'analyse
@@ -41,7 +41,8 @@ pour avoir un retour rapide des participants
 1. Je dois valider le sondage
 1. Le sondage apparait dans la liste des sondages du canal
 
-## En tant que participant,
+## Répondre à un sondage
+En tant que participant,
 je peux répondre à un sondage,
 pour donner du retour à l'auteur du sondage
 
