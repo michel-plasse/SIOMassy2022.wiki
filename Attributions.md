@@ -1,6 +1,6 @@
 # Répartitions des fonctionnalités
 
-## **_Karim AMMARI_**
+## **_ *Karim AMMARI_**
 * Le participant affiche un EFG, en listant ses groupes et leurs membres [3, peut explorer JSON].
 * Le formateur lance un questionnaire dans une séance. [1]
 
