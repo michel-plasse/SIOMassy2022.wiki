@@ -24,7 +24,8 @@ pour en faire la synthèse ou l'analyse
 
 
 
-## En tant que formateur,
+## Créer un sondage
+En tant que formateur,
 je peux créer un sondage dans un canal,
 pour avoir un retour rapide des participants
 
