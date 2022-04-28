@@ -17,12 +17,10 @@ je peux voir les résultats d'un sondage,
 pour en faire la synthèse ou l'analyse
 
 ### Tests d'acceptation
-1. Sont affichés l'énoncé, l'auteur du sondage
-1. La réponse (ou non réponse) de tous les membres du canal du sondage sont affichées
-1. Les membres sont triés par ordre alphabétique
-1. Chaque réponse affiche les prénoms et nom du membre, avec sa réponse s'il en a donné une
-
-
+1. Sont affichés l'énoncé et l'auteur du sondage (prénom et nom).
+1. La réponse (ou non réponse) de tous les membres du canal associé au sondage sont affichées.
+1. Les lignes sont triées par ordre alphabétique du nom du membre.
+1. Chaque réponse comprend les prénoms et nom du membre, avec sa réponse s'il en a donné une.
 
 ## Créer un sondage
 En tant que formateur,
