@@ -1,4 +1,4 @@
-# Répartitions des fonctionnalités :
+# Répartition des fonctionnalités :
 
 ## **_- Karim AMMARI_**
 * Le participant affiche un EFG, en listant ses groupes et leurs membres [3, peut explorer JSON].
