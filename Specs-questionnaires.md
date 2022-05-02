@@ -15,4 +15,10 @@ pour en lancer un dans un canal.
    1. Je dois valider.
    1. Le questionnaire apparait alors dans le canal.
 
-## Créer un questionnaire
+## Lancer un questionnaire dans un canal
+En tant que formateur,
+je peux lancer un questionnaire dans un canal,
+pour que les étudiants puissent s'y entrainer.
+
+###  Critères d’acceptation 
+1. Le questionnaire apparait alors dans la liste des entrainements du canal. 
