@@ -7,7 +7,7 @@ je peux lister tous mes questionnaires<br/>
 pour en lancer un dans un canal.
 
 ###  Critères d’acceptation 
-1. La liste affiche pour chaque questionnaire : le titre, la durée et le nombre de questions
+1. La liste affiche pour chaque questionnaire : le titre, la durée et le nombre de questions, plus un lien pour l'ajouter à un canal
 1. La liste est triée du plus récent au plus ancien (date de création).
 1. Tous les questionnaires créés par le formateur sont affichés.
 1. Pour chaque questionnaire
@@ -21,4 +21,5 @@ je peux lancer un questionnaire dans un canal,
 pour que les étudiants puissent s'y entrainer.
 
 ###  Critères d’acceptation 
+1. Je dois sélectionner le canal où le lancer. 
 1. Le questionnaire apparait alors dans la liste des entrainements du canal. 
